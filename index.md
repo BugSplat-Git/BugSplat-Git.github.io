@@ -15,8 +15,8 @@ Our pages site [bugsplat-git.github.io](bugsplat-git.github.io) is currently und
 Here are a few sample integrations:
 
 | Platform | Sample | Docs |
-| Angular  | [my-angular-crasher](./my-angular-crasher/) | [link](https://docs.bugsplat.com/introduction/getting-started/integrations/web/angular) |
-| React    | [my-react-crasher](./my-react-crasher/)     | [link](https://docs.bugsplat.com/introduction/getting-started/integrations/web/react) |
+| Angular  | [my-angular-crasher](https://bugsplat-git.github.io/bugsplat-ng/) | [link](https://docs.bugsplat.com/introduction/getting-started/integrations/web/angular) |
+| React    | [my-react-crasher](https://bugsplat-git.github.io/bugsplat-react/) | [link](https://docs.bugsplat.com/introduction/getting-started/integrations/web/react) |
 | JavaScript | [my-javascript-crasher](./my-javascript-crasher/)  | [link](https://docs.bugsplat.com/introduction/getting-started/integrations/web/javascript) |
 
 ## Libraries
